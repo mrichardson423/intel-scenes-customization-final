@@ -11,3 +11,12 @@ venv/
 .env
 
 data/
+
+.ipynb_checkpoints/
+*.pyc
+logs/
+runs/
+artifacts/checkpoints/
+artifacts/exports/*.pt
+artifacts/exports/*.pth
+artifacts/exports/*.onnx
