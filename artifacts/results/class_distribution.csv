@@ -1,0 +1,7 @@
+Class,Train,Validation,Test
+buildings,1972,219,437
+forest,2044,227,474
+glacier,2163,241,553
+mountain,2261,251,525
+sea,2046,228,510
+street,2144,238,501
