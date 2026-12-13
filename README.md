@@ -142,4 +142,4 @@ The complete analysis of model design choices, hyperparameters, ablation studies
 
 **Submission Tag:** `v1.0-submission`
 
-**Commit Hash:** TBD
+**Commit Hash:** 99c0b37d4e5ed05228fd1b83194e7fb61106a3cc
